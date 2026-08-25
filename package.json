@@ -1,0 +1,21 @@
+{
+  "name": "s-secure-web-shorthand",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A local, auditable s: to https:// resolver.",
+  "bin": {
+    "s": "./cli/s.js"
+  },
+  "scripts": {
+    "build:chrome": "node scripts/build-chrome.js",
+    "build:macos": "./native/macos/build.sh",
+    "test": "node --test",
+    "test:macos": "./native/macos/test.sh",
+    "check": "npm run build:chrome && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=s: Secure Web Shorthand
+Comment=Open s: destinations using HTTPS
+Exec="@CLI@" --open %u
+Terminal=false
+NoDisplay=true
+MimeType=x-scheme-handler/s;

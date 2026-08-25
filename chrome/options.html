@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>s: Secure Web Shorthand</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true">s:</div>
+      <h1>Secure Shorthand</h1>
+      <p class="status" id="status">Secure Shorthand is active.</p>
+      <label class="toggle"><input id="enabled" type="checkbox"> Enable the omnibox resolver</label>
+
+      <section>
+        <h2>Try it</h2>
+        <ol>
+          <li>Focus Chrome's address bar.</li>
+          <li>Type <kbd>s</kbd>, then <kbd>Space</kbd>.</li>
+          <li>Type <code>example.com</code> and press Enter.</li>
+        </ol>
+        <p>The extension locally opens <code>https://example.com</code>.</p>
+      </section>
+
+      <section>
+        <h2>Browser diagnostics</h2>
+        <dl>
+          <dt>Chrome keyword syntax</dt><dd class="yes">Available: <code>s example.com</code></dd>
+          <dt>Literal address-bar syntax</dt><dd class="no">Unavailable to extensions: <code>s:example.com</code></dd>
+          <dt>Literal clickable links</dt><dd>Available after installing a native OS handler.</dd>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Privacy</h2>
+        <p>Resolution happens on this device. The extension has no backend, analytics, telemetry, host permissions, or content scripts.</p>
+      </section>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
